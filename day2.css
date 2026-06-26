@@ -1,0 +1,172 @@
+*{
+margin:0%;
+padding:0%;
+box-sizing: border-box;
+}
+html,
+body{
+height: 100%;
+width: 100%;
+background-color: black;
+font-family: sans-serif;
+}
+.nav{
+    height: 15%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 70px;
+
+}
+.navl{
+height: 50px;
+width: 250px;
+background-color: aqua;
+background-image: url(./1782468783712.png);
+background-position: center;
+background-size: cover;
+
+
+}
+.navc{
+    display: flex;
+    gap: 35px;
+    font-size: 18px;
+    font-weight: 300;
+    color: white;
+}
+.navr button{
+    padding: 10px 35px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    background-color: rgba(63, 60, 60, 0.452);
+}
+    
+.nav  p:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.nav  button:hover{
+    cursor: pointer;
+    background-color: rgb(31, 23, 23);
+}
+.container{
+    height: 30%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    font-weight: 600;
+}
+.container2{
+    height: 10%;
+    background-color: black;
+    display: flex;
+    gap: 20px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 60%;
+    width: 4.2%;
+    background-color: rgba(63, 60, 60, 0.452);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 1s ease 0.5s;
+}
+.box1{
+    height: 60%;
+    width: 7%;
+    background-color: rgba(63, 60, 60, 0.452);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 1s ease 0.5s;
+}
+.box:hover{
+    background-color: rgba(204, 68, 15, 0.699);
+    cursor: pointer;
+}
+.box1:hover{
+    background-color: rgba(204, 68, 15, 0.699);
+    cursor: pointer;
+}
+.container3{
+    height: 70%;
+    width: 100%;
+    background-color:black;
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center
+    }
+.boxes{
+    height: 95%;
+    width: 27.9%;
+    background-color: rgba(63, 60, 60, 0.452);
+    border-radius: 20px;
+}
+.sub10{
+    height: 55%;
+    width: 100%;
+    background-image: url(./0.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 25px;
+}
+.sub20{
+    height: 55%;
+    width: 100%;
+    background-image: url(./allec-gomes-9xpnmt41NKM-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 25px;
+}
+.sub30{
+    height: 55%;
+    width: 100%;
+    background-image: url(./amber-kipp-75715CVEJhI-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 25px;
+}
+.sub1{
+    height: 9%;
+    width: 18%;
+    background-color: rgb(141, 65, 65);
+    border-radius: 20px;
+    margin-top: 15px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(197, 127, 127);
+    font-weight: 600;
+}
+.heading{
+    margin-left: 20px;
+    color: white;
+    font-size: 15px;
+}
+.heading h1{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.heading p{
+    color: rgb(65, 61, 61);
+    font-weight: 500;
+}
+
